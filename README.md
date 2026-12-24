@@ -2,7 +2,7 @@
 
 Trouve où partir en train à 0 € avec l'abonnement MAX JEUNE, à partir de l'open data SNCF.
 
-**[Ouvrir le site](https://TON-PSEUDO.github.io/max-jeune/)**
+**[Ouvrir le site](https://max0u123.github.io/max-jeune/)**
 
 ## Fonctionnalités
 
