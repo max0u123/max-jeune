@@ -28,14 +28,14 @@ Le site est une page statique, sans serveur ni base de données.
 | --- | --- |
 | `index.html` | Le site : interface, styles et logique |
 | `build_tgv.py` | Récupération et préparation des données |
-| `.github/workflows/site.yml` | Actualisation et mise en ligne automatiques |
+| `.github/workflows/static.yml` | Actualisation et mise en ligne automatiques |
 
 ## Lancer le site en local
 
 Il faut Python 3 et `curl`. Aucune bibliothèque à installer.
 
 ```bash
-git clone https://github.com/TON-PSEUDO/max-jeune.git
+git clone https://github.com/max0u123/max-jeune.git
 cd max-jeune
 python3 build_tgv.py .
 python3 -m http.server 8000
